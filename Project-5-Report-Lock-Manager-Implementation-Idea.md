@@ -1,4 +1,4 @@
-# **Project 5 - Report Lock Manager Implementation Idea**<br>
+# **Project 5 Report - Lock Manager Implementation Idea**<br>
 
 ## 기본 구상<br>
 ### 기본 구조체 형식<br>
