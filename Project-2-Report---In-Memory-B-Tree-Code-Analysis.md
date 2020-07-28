@@ -36,7 +36,7 @@ typedef struct node {
 
 *  `void ** pointers;`<br>
 leaf에서는 동일 index의 key값에 해당하는 record의 포인터를 갖는다. <br>
-internal에서는 0번에는 0번 key보다 작은 key가 모인 node*값을 갖고, 1번부터는 i-1번 key보다 크거나 같은 key가 모인 node* 값을 갖는다.
+internal에서는 0번에는 0번 key보다 작은 key가 모인 node값을 갖고, 1번부터는 i-1번 key보다 크거나 같은 key가 모인 node 값을 갖는다.
 
 *  `int * key;`<br>
 leaf에서는 해당 node에 저장된 record의 key값을 갖는다. key의 index 'i'는 pointers의 index 'i'에 대응된다.<br>
